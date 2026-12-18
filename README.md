@@ -15,6 +15,8 @@ composer require iconify-set/fa6-regular
 
 ## Usage
 
+This package ties in seamlessly with the [Laravel Iconify API](https://github.com/abetwothree/laravel-iconify-api) for rendering icons in a Laravel application. However, this package also works standalone for your personal use as needed.
+
 Each icon is a case of the string-backed `IconifySet\Fa6Regular` enum. The case value is the full Iconify icon name.
 
 ```php
